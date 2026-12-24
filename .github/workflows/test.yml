@@ -12,5 +12,4 @@ jobs:
       - run: npm install
       - run: npx @guidepup/setup setup
       - run: npx @guidepup/setup install
-      - run: npx playwright install chromium
       - run: npx playwright test
