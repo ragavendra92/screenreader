@@ -5,7 +5,7 @@ test("NVDA reads the heading", async ({ page, nvda }) => {
   await page.goto("https://amnet.com/", { waitUntil: "load" });
   await nvda.navigateToWebContent();
 
-  for (let i = 0; i < 30; i++) {
+  for (let i = 0; i < 50; i++) {
     await nvda.next();
   }
 
