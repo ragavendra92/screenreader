@@ -1,0 +1,7 @@
+{
+  "devDependencies": {
+    "@guidepup/guidepup": "latest",
+    "@guidepup/playwright": "latest",
+    "@playwright/test": "latest"
+  }
+}
